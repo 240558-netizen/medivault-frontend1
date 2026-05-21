@@ -1,0 +1,16 @@
+.dashboard-container {
+  display: flex;
+}
+
+.dashboard-content {
+  padding: 20px;
+  width: 100%;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

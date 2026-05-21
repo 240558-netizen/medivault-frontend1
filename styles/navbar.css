@@ -1,0 +1,16 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.navbar button {
+  background: var(--danger-color);
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}

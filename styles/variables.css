@@ -1,0 +1,14 @@
+:root {
+  /* Colors */
+  --primary-color: #2563eb;
+  --secondary-color: #1e293b;
+  --success-color: #22c55e;
+  --danger-color: #ef4444;
+  --background: #f1f5f9;
+  --text-color: #0f172a;
+
+  /* Border Radius */
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --radius-lg: 15px;
+}

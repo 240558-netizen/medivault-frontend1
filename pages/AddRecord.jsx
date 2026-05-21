@@ -108,11 +108,43 @@ const AddRecord = () => {
 };
 
 const styles = {
-  layout: { display: "flex", minHeight: "100vh", background: "#f4f6f9" },
-  content: { flex: 1, padding: "30px", display: "flex", justifyContent: "center", alignItems: "flex-start" },
-  card: { width: "100%", maxWidth: "500px", background: "#fff", padding: "25px", borderRadius: "12px", boxShadow: "0 8px 20px rgba(0,0,0,0.1)" },
-  title: { marginBottom: "20px", textAlign: "center", color: "#333", fontFamily: "Arial, sans-serif" },
-  buttonWrapper: { marginTop: "15px" },
+  layout: {
+    display: "flex",
+    minHeight: "100vh",
+    background: "linear-gradient(to right, #eef2f7, #f8fbff)",
+  },
+
+  content: {
+    flex: 1,
+    padding: "40px",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "flex-start",
+  },
+
+  card: {
+    width: "100%",
+    maxWidth: "550px",
+    background: "#fff",
+    padding: "35px",
+    borderRadius: "18px",
+    boxShadow: "0 10px 30px rgba(0,0,0,0.12)",
+    transition: "0.3s ease",
+  },
+
+  title: {
+    marginBottom: "25px",
+    textAlign: "center",
+    color: "#222",
+    fontFamily: "Arial, sans-serif",
+    fontSize: "28px",
+    fontWeight: "bold",
+    letterSpacing: "0.5px",
+  },
+
+  buttonWrapper: {
+    marginTop: "20px",
+  },
 };
 
 export default AddRecord;
